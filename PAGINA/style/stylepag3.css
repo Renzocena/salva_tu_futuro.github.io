@@ -1,0 +1,267 @@
+@font-face {
+    font-family: "lato";
+    src: url(../FUENTES/Small\ Cake.otf);
+    font-weight: bold;
+    font-style: bold;
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.527);
+    position: relative;
+    height: 190px;
+    width: 100%;
+}
+
+body {
+    margin-left: 78.500px;
+    margin-right: 78.500px;
+    padding-bottom: 60px;
+    font-family: "Cake", sans-serif;
+    min-height: 1100px;
+    background-image: url(../images/papel.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat:no-repeat;
+    
+}
+
+#enca {
+    text-align:right;
+    padding-bottom: 1px;
+    font-weight: bolder
+}
+
+#enca h1 {
+
+
+    text-align:center;
+    padding-bottom: 66;
+
+
+}
+
+
+#enca img {
+    
+    padding-top: 10px;
+    height: 90%;
+    width: 300px;
+}
+
+
+
+#enca h1 {
+    position:  absolute;
+    top: 40px;
+    left: 46%;
+    transform: translateX(-50%);
+    margin: 0;
+
+
+}
+
+
+
+
+h1 {
+    font-family:"lato";
+    color: #F5F5DC; 
+    font-weight: bolder;
+    -webkit-text-stroke: 1.9px;
+    -webkit-text-stroke-color: black;
+    display: flex;
+    margin: 27px;
+}
+
+
+h2 {
+        background-color: rgba(134, 134, 134, 0.685);
+        margin-top: 80px;
+        font-family:"lato";
+        color: #ffffff;
+        font-weight: bolder;
+        -webkit-text-stroke: 1.3px;
+        -webkit-text-stroke-color: black;
+       
+    
+}
+
+
+
+#a2 {
+    padding-top: 50px;
+    position: absolute;
+    top: 75px;
+    left: 15%;
+    color: #000000;  
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+
+.menu_tipos nav {
+    padding-top: 50px;
+    position: absolute;
+    top: 63px;
+    left: 30%;
+}
+
+
+.menu_tipos nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu_tipos nav ul li {
+    position: relative;
+}
+
+.menu_tipos nav ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.menu_tipos nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.699);
+}
+
+
+.menu_tipos nav ul li ul {
+    position: absolute;
+    font-size: 12px;
+    top: 100%;
+    left: -111px;
+    min-width: 150px;
+    z-index: 1000;
+    flex-direction: row;
+
+    
+    transform: translateY(-20px); 
+    opacity: 0;                   
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    pointer-events: none;     
+}
+
+
+.menu_tipos nav ul li:hover > ul {
+    transform: translateY(0);   
+    opacity: 1;                
+    pointer-events: auto;  
+}
+
+
+.menu_tipos nav ul li ul li a {
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-top-right-radius: 20px;
+    border-end-end-radius: 20px;
+
+}
+
+.menu_tipos nav ul li ul li a:hover {
+    background-color: #000000;
+}
+
+
+
+#DESCUBRE{ 
+
+    padding-top: 50px;
+    position: absolute;
+    top: 6px;
+    left: 300px;
+    font-weight: bold;
+
+}
+
+
+.menu_descubre nav {
+    padding-top: 50px;
+    position: absolute;
+    top: 63px;
+    left: 30%;
+}
+
+
+.menu_descubre nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu_descubre nav ul li {
+    position: relative;
+}
+
+.menu_descubre nav ul li a {
+    display: block;
+    padding: 12px 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.menu_descubre nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.699);
+}
+
+
+.menu_descubre nav ul li ul {
+    position: absolute;
+    font-size: 12px;
+    top: 100%;
+    left: -16px;
+    min-width: 150px;
+    z-index: 1000;
+    flex-direction: row;
+
+    
+    transform: translateY(-20px); 
+    opacity: 0;                   
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    pointer-events: none;     
+}
+
+
+.menu_descubre nav ul li:hover > ul {
+    transform: translateY(0);   
+    opacity: 1;                
+    pointer-events: auto;  
+}
+
+
+.menu_descubre nav ul li ul li a {
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-top-right-radius: 20px;
+    border-end-end-radius: 20px;
+
+}
+
+.menu_descubre nav ul li ul li a:hover {
+    background-color: #000000;
+}
+
+
+
+
+
+p {
+    margin-right: 50px;
+    text-align: justify;
+    -webkit-text-stroke: 0.px;
+    border-top-right-radius: 20px;
+    border-end-end-radius: 20px;
+    font-family:sans-serif;
+    color: rgb(0, 0, 0)
+
+}
